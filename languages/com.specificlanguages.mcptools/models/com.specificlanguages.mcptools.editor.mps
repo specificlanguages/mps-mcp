@@ -84,16 +84,16 @@
             <property role="VOm3f" value="true" />
           </node>
         </node>
-        <node concept="3EZMnI" id="22YFFfX1skM" role="3EZMnx">
-          <node concept="l2Vlx" id="22YFFfX1skN" role="2iSdaV" />
-          <node concept="3F0A7n" id="22YFFfX1skL" role="3EZMnx">
-            <ref role="1NtTu8" to="ljc3:22YFFfWZiZD" resolve="description" />
-          </node>
-          <node concept="lj46D" id="22YFFfX1skO" role="3F10Kt">
+        <node concept="3EZMnI" id="1laxXvWLmcm" role="3EZMnx">
+          <node concept="l2Vlx" id="1laxXvWLmcn" role="2iSdaV" />
+          <node concept="lj46D" id="1laxXvWLmco" role="3F10Kt">
             <property role="VOm3f" value="true" />
           </node>
-          <node concept="ljvvj" id="22YFFfX1skP" role="3F10Kt">
+          <node concept="ljvvj" id="1laxXvWLmcp" role="3F10Kt">
             <property role="VOm3f" value="true" />
+          </node>
+          <node concept="3F1sOY" id="1laxXvWLmcq" role="3EZMnx">
+            <ref role="1NtTu8" to="ljc3:4VF3Ts5AoyR" resolve="description" />
           </node>
         </node>
         <node concept="3F0ifn" id="22YFFfX1skQ" role="3EZMnx">
@@ -164,10 +164,10 @@
     <ref role="1XX52x" to="ljc3:22YFFfWZiZK" resolve="McpToolGroup" />
     <node concept="3EZMnI" id="22YFFfX1slq" role="2wV5jI">
       <node concept="l2Vlx" id="22YFFfX1slr" role="2iSdaV" />
-      <node concept="3F0ifn" id="22YFFfX1slj" role="3EZMnx">
-        <property role="3F0ifm" value="mcp tool group" />
-        <node concept="ljvvj" id="22YFFfX1slk" role="3F10Kt">
-          <property role="VOm3f" value="true" />
+      <node concept="3EZMnI" id="2poH57HDkWh" role="3EZMnx">
+        <node concept="l2Vlx" id="2poH57HDkWi" role="2iSdaV" />
+        <node concept="3F0A7n" id="2poH57HDkWk" role="3EZMnx">
+          <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
         </node>
       </node>
       <node concept="3EZMnI" id="22YFFfX1sln" role="3EZMnx">
